@@ -1,0 +1,272 @@
+[
+  {
+    "rank": 1,
+    "title": "活着",
+    "author": "余华",
+    "publisher": "作家出版社",
+    "published": "2012-8",
+    "rating": 9.4,
+    "votes": 932192,
+    "cover": "library/001.jpg"
+  },
+  {
+    "rank": 2,
+    "title": "围城",
+    "author": "钱钟书",
+    "publisher": "人民文学出版社",
+    "published": "1991-2",
+    "rating": 9.0,
+    "votes": 464744,
+    "cover": "library/002.jpg"
+  },
+  {
+    "rank": 3,
+    "title": "我与地坛",
+    "author": "史铁生",
+    "publisher": "北京出版社",
+    "published": "2017-1",
+    "rating": 9.0,
+    "votes": 22,
+    "cover": "library/003.jpg"
+  },
+  {
+    "rank": 4,
+    "title": "黄金时代",
+    "author": "王小波",
+    "publisher": "作家出版社",
+    "published": "2016-7-1",
+    "rating": 9.1,
+    "votes": 812,
+    "cover": "library/004.jpg"
+  },
+  {
+    "rank": 5,
+    "title": "献给阿尔吉侬的花束",
+    "author": "[美] 丹尼尔·凯斯",
+    "publisher": "广西师范大学出版社",
+    "published": "2015-4",
+    "rating": 9.1,
+    "votes": 142460,
+    "cover": "library/005.jpg"
+  },
+  {
+    "rank": 6,
+    "title": "撒哈拉的故事",
+    "author": "三毛",
+    "publisher": "哈尔滨出版社",
+    "published": "2003-8",
+    "rating": 9.2,
+    "votes": 204097,
+    "cover": "library/006.jpg"
+  },
+  {
+    "rank": 7,
+    "title": "沉默的大多数",
+    "author": "王小波",
+    "publisher": "中国青年出版社",
+    "published": "1997-10",
+    "rating": 9.1,
+    "votes": 162822,
+    "cover": "library/007.jpg"
+  },
+  {
+    "rank": 8,
+    "title": "我们仨",
+    "author": "杨绛",
+    "publisher": "生活·读书·新知三联书店",
+    "published": "2003-7",
+    "rating": 8.8,
+    "votes": 327800,
+    "cover": "library/008.jpg"
+  },
+  {
+    "rank": 9,
+    "title": "绿毛水怪",
+    "author": "王小波",
+    "publisher": "北京十月文艺出版社",
+    "published": "2018-6",
+    "rating": 9.1,
+    "votes": 28117,
+    "cover": "library/009.jpg"
+  },
+  {
+    "rank": 10,
+    "title": "一只特立独行的猪",
+    "author": "王小波",
+    "publisher": "北方文艺出版社",
+    "published": "2006-4",
+    "rating": 8.9,
+    "votes": 76545,
+    "cover": "library/010.jpg"
+  },
+  {
+    "rank": 11,
+    "title": "爱你就像爱生命",
+    "author": "王小波 / 李银河",
+    "publisher": "浙江文艺出版社",
+    "published": "2013-5-1",
+    "rating": 8.7,
+    "votes": 2244,
+    "cover": "library/011.jpg"
+  },
+  {
+    "rank": 12,
+    "title": "似水柔情",
+    "author": "王小波",
+    "publisher": "北京十月文艺出版社",
+    "published": "2018-7",
+    "rating": 8.4,
+    "votes": 2520,
+    "cover": "library/012.jpg"
+  },
+  {
+    "rank": 13,
+    "title": "许三观卖血记",
+    "author": "余华",
+    "publisher": "作家出版社",
+    "published": "2012-9",
+    "rating": 9.2,
+    "votes": 209059,
+    "cover": "library/013.jpg"
+  },
+  {
+    "rank": 14,
+    "title": "兄弟",
+    "author": "余华",
+    "publisher": "作家出版社",
+    "published": "2012-9-1",
+    "rating": 8.5,
+    "votes": 92369,
+    "cover": "library/014.jpg"
+  },
+  {
+    "rank": 15,
+    "title": "在细雨中呼喊",
+    "author": "余华",
+    "publisher": "作家出版社",
+    "published": "2012-11-1",
+    "rating": 8.8,
+    "votes": 95429,
+    "cover": "library/015.jpg"
+  },
+  {
+    "rank": 16,
+    "title": "梦里花落知多少",
+    "author": "三毛",
+    "publisher": "湖南文艺出版社",
+    "published": "1993-07",
+    "rating": 8.8,
+    "votes": 3489,
+    "cover": "library/016.jpg"
+  },
+  {
+    "rank": 17,
+    "title": "边城",
+    "author": "沈从文",
+    "publisher": "北京联合出版公司",
+    "published": "2017-3",
+    "rating": 8.8,
+    "votes": 623,
+    "cover": "library/017.jpg"
+  },
+  {
+    "rank": 18,
+    "title": "云边有个小卖部",
+    "author": "张嘉佳",
+    "publisher": "湖南文艺出版社",
+    "published": "2018-7",
+    "rating": 7.3,
+    "votes": 100218,
+    "cover": "library/018.jpg"
+  },
+  {
+    "rank": 19,
+    "title": "分成两半的子爵",
+    "author": "[意] 伊塔洛·卡尔维诺",
+    "publisher": "译林出版社",
+    "published": "2012-4-1",
+    "rating": 8.8,
+    "votes": 35674,
+    "cover": "library/019.jpg"
+  },
+  {
+    "rank": 20,
+    "title": "月亮与六便士",
+    "author": "[英] 威廉·萨默塞特·毛姆",
+    "publisher": "浙江文艺出版社",
+    "published": "2017-1-1",
+    "rating": 8.7,
+    "votes": 235714,
+    "cover": "library/020.jpg"
+  },
+  {
+    "rank": 21,
+    "title": "米格尔街",
+    "author": "[英] V. S. 奈保尔",
+    "publisher": "南海出版公司",
+    "published": "2013-7",
+    "rating": 8.4,
+    "votes": 17347,
+    "cover": "library/021.jpg"
+  },
+  {
+    "rank": 22,
+    "title": "马可瓦尔多",
+    "author": "[意] 伊塔洛·卡尔维诺",
+    "publisher": "译林出版社",
+    "published": "2020-1",
+    "rating": 8.9,
+    "votes": 27617,
+    "cover": "library/022.jpg"
+  },
+  {
+    "rank": 23,
+    "title": "步履不停",
+    "author": "[日] 是枝裕和",
+    "publisher": "北京联合出版公司",
+    "published": "2017-5",
+    "rating": 8.7,
+    "votes": 44336,
+    "cover": "library/023.jpg"
+  },
+  {
+    "rank": 24,
+    "title": "天才在左，疯子在右",
+    "author": "高铭",
+    "publisher": "北京联合出版公司",
+    "published": "2016-1-1",
+    "rating": 7.1,
+    "votes": 46668,
+    "cover": "library/024.jpg"
+  },
+  {
+    "rank": 25,
+    "title": "追风筝的人",
+    "author": "[美] 卡勒德·胡赛尼",
+    "publisher": "上海人民出版社",
+    "published": "2006-5",
+    "rating": 8.9,
+    "votes": 832795,
+    "cover": "library/025.jpg"
+  },
+  {
+    "rank": 26,
+    "title": "小王子",
+    "author": "[法] 安东尼·德·圣-埃克苏佩里",
+    "publisher": "人民文学出版社",
+    "published": "2003-8",
+    "rating": 9.1,
+    "votes": 806472,
+    "cover": "library/026.jpg"
+  },
+  {
+    "rank": 27,
+    "title": "罗生门",
+    "author": "[日] 芥川龙之介",
+    "publisher": "上海译文出版社",
+    "published": "2008-7",
+    "rating": 8.7,
+    "votes": 77795,
+    "cover": "library/027.jpg"
+  }
+]
