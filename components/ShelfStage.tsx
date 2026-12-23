@@ -20,7 +20,7 @@ export default function ShelfStage({
   useEffect(() => {
     const root = rootRef.current;
     if (!root) return;
-    const handle = mountShelf(root);
+    const handle = mountShelf(root, process.env.NEXT_PUBLIC_BASE_PATH || "");
     handleRef.current = handle;
     return () => {
       handle.destroy();
